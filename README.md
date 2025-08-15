@@ -1,4 +1,5 @@
 # Pinecone Model Context Protocol Server for Claude Desktop.
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/sirmews/mcp-pinecone)](https://archestra.ai/mcp-catalog/sirmews__mcp-pinecone)
 
 [![smithery badge](https://smithery.ai/badge/mcp-pinecone)](https://smithery.ai/server/mcp-pinecone)
 
